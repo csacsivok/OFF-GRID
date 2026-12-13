@@ -1,5 +1,5 @@
 const Stripe = require("stripe");
-const stripe = Stripe("sk_test_51UlYavCqtdRSJzVFE7YypASPzl3PSJT9m8w75givT0oErXivgY9o6ascOUukVytauzL6RtsWBzRDl2KLgxAhAN3z00aBug73Ab");
+const stripe = Stripe(process.env.STRIPE_SECRET_KEY);
 
 // Árak Ft-ban – ugyanazok a nevek, mint az index.html-ben
 const ARAK = {
