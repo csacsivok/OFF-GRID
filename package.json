@@ -1,0 +1,6 @@
+{
+  "name": "offgrid",
+  "dependencies": {
+    "stripe": "^17.0.0"
+  }
+}
